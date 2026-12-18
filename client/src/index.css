@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f3ee; color: #1f2a24; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 14px 20px; background: #fff; border-bottom: 1px solid #e3dfd5; }
+.logo { font-weight: 700; color: #1d5c43; text-decoration: none; font-size: 18px; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; }
+.card { display: flex; flex-direction: column; gap: 12px; background: #fff; border: 1px solid #e3dfd5; border-radius: 12px; padding: 18px; margin: 16px 0; }
+.narrow { max-width: 380px; margin: 56px auto; }
+.card h1, .card h2, .card h3, .card p, .card ul { margin: 0; }
+.item { flex-direction: row; justify-content: space-between; align-items: center; color: inherit; text-decoration: none; }
+label { display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; flex: 1; min-width: 140px; }
+input, select, textarea { font: inherit; font-weight: 400; padding: 9px; border: 1px solid #cfc9bb; border-radius: 8px; background: #fff; }
+textarea { min-height: 72px; resize: vertical; }
+.row, .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+button { font: inherit; font-weight: 600; padding: 9px 16px; border-radius: 8px; border: 1px solid #1d5c43; background: #1d5c43; color: #fff; cursor: pointer; }
+button:disabled { opacity: .5; }
+button.ghost { background: transparent; color: #1d5c43; }
+button.danger { color: #a33a2a; border-color: #a33a2a; }
+.muted { color: #6b736d; font-size: 14px; font-weight: 400; }
+.error { color: #a33a2a; font-size: 14px; }
+.badge { font-size: 12px; padding: 4px 9px; border-radius: 99px; background: #ece9e1; white-space: nowrap; text-transform: capitalize; }
+.badge.published, .badge.done { background: #dcebdf; }
+.badge.blocked { background: #f6ddd7; }
+.task-head { display: flex; justify-content: space-between; gap: 8px; }
+.task.blocked { border-left: 4px solid #a33a2a; }
+.task p { white-space: pre-wrap; font-size: 14px; }
+.link { font-size: 13px; color: #1d5c43; overflow-wrap: anywhere; }
+.bar { height: 8px; background: #ece9e1; border-radius: 99px; overflow: hidden; }
+.bar div { height: 100%; background: #1d5c43; transition: width .3s; }
+ul { padding-left: 18px; font-size: 14px; }
